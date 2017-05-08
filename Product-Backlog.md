@@ -11,3 +11,5 @@ Scrum 3: Get search working, once we complete this, we can start adding our own 
 Scrum 4: Create a nice layout for the tweets. Make each tweet show up on their own 'card'. 
 
 Scrum 5: add messages for about and help pages. Add materialized to keep the site consistent in style.
+
+Scrum 6/7: Come up with cool ideas for the site, that can help make it unique. Add our images to the About page, and properly link our emails.
