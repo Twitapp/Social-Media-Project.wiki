@@ -16,3 +16,9 @@ As a user, I want a nicer table for my tweets.
 
 **Scrum 5:**
 As a confused person, I need an About and Help page so I can figure out what to do.
+
+**Scrum 6:**
+As a user, I would like something unique that I can do, such as a 'like' function. 
+
+**Scrum 7:**
+As a curious person, I want to be able to contact the creators.
