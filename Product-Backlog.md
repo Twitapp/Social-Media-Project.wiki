@@ -12,4 +12,4 @@ Scrum 4: Create a nice layout for the tweets. Make each tweet show up on their o
 
 Scrum 5: add messages for about and help pages. Add materialized to keep the site consistent in style.
 
-Scrum 6/7: Come up with cool ideas for the site, that can help make it unique. Add our images to the About page, and properly link our emails.
+Scrum 6/7: Work on adding the 'like' function to the site. Add our images to the About page, and properly link our emails.
