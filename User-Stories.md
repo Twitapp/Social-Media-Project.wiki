@@ -8,7 +8,7 @@ As a social media activist, I want a nice login and register page so that the we
 
 **Scrum 3:**
 As a user, I want to be able to search by hashtags. 
-As a user I want a search bar so that I can look at specific hashtags, users, and tweets.
+As a user, I also want a search bar so that I can look at specific hashtags, users, and tweets.
 
 
 **Scrum 4:**
