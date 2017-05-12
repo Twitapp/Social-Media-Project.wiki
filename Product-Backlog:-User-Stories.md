@@ -22,3 +22,6 @@ As a user, I would like something unique that I can do, such as a 'like' functio
 
 **Scrum 7:**
 As a curious person, I want to be able to contact the creators.
+
+**Scrum 8:**
+As a bored person, I want to be able to post and see cool images and photos on the website.
