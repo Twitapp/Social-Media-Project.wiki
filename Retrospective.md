@@ -17,7 +17,7 @@ both sure of exactly what to work on.
 
 * We didn't spend enough time communicating ideas for the project with each other which resulted in us 
 
-**## What we can do differently to improve?**
+## **What we can do differently to improve?**
 
 * Next time, we can spend more time creating thorough user stories at the beginning of the sprint, so we know exactly what the product we are making should be able to do. This can add more structure to the sprint because we can have a "checklist" of tasks to complete that will lead to our end product. 
 
