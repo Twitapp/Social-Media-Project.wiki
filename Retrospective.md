@@ -15,10 +15,10 @@
 caused the sprint to be rather unstructured, and made it difficult to share programming tasks because we weren't
 both sure of exactly what to work on.
 
-* We didn't spend enough time communicating ideas for the project with each other which resulted in us 
+* We didn't spend enough time communicating what each of us were working on which prevented us from being able to understand our progress in the sprint. Our lack of communication also prevented us from being able to share programming responsibilities. Since we didn't communicate what we were working on very well, and didn't have a thorough sprint backlog, we couldn't assign programming tasks to each other effectively which could have slowed our progress substantially.
 
 ## **What we can do differently to improve?**
 
 * Next time, we can spend more time creating thorough user stories at the beginning of the sprint, so we know exactly what the product we are making should be able to do. This can add more structure to the sprint because we can have a "checklist" of tasks to complete that will lead to our end product. 
 
-* Next time, we should also try and do a better job of sharing the programming responsibilities
+* Next time, we should also try and do a better job of sharing the programming responsibilities. This could enable us to complete user stories more efficiently and allow us to complete the sprint in a quicker time frame.
