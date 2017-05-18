@@ -19,6 +19,8 @@ both sure of exactly what to work on.
 
 ## **What we can do differently to improve?**
 
-* Next time, we can spend more time creating thorough user stories at the beginning of the sprint, so we know exactly what the product we are making should be able to do. This can add more structure to the sprint because we can have a "checklist" of tasks to complete that will lead to our end product. 
+* Next time, we can spend more time creating thorough user stories at the beginning of the sprint, so we know exactly what the product we are making should be able to do. This can add more structure to the sprint because we can have thorough user stories which can serve as a "checklist" of tasks to complete in order to finish the project. 
 
 * Next time, we should also try and do a better job of sharing the programming responsibilities. This could enable us to complete user stories more efficiently and allow us to complete the sprint in a quicker time frame.
+
+* We should also communicate more with each other. This could enable us to understand the progress of the project and help assign new user stories to team members when they complete one they were already working on.
